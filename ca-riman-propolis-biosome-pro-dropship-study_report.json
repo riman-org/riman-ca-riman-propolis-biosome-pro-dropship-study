@@ -856,5 +856,9 @@
       ],
       "conclusion": "Le RIMAN Skincare Propolis Biosome-Pro démontre une efficacité exceptionnelle en matière de protection antioxydante apaisante et d'adéquation de texture pour les hivers rigoureux du Canada, comme en témoigne une note Top-2-Box de 93,5 % pour le soutien de la barrière. Cependant, la viabilité commerciale du modèle de drop-shipping sans stock est limitée par une sensibilité significative aux prix des consommateurs et un manque de confiance immédiate dans la transparence réglementaire et la complexité INCI. Avec un NPS de +1 et une moyenne composite de 3,57, le produit est prometteur mais nécessite des interventions ciblées. Le succès dépend de la capacité à outiller les planificateurs indépendants avec des outils pédagogiques simplifiés pour expliquer les technologies de livraison brevetées et à exploiter les données cliniques pour établir la crédibilité. En comblant ces lacunes informationnelles, RIMAN peut transformer les hautes performances du produit en une croissance B2B durable sur le marché canadien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
